@@ -15,17 +15,17 @@ const products = [
     },
     {
         barcode: "132900000003",
-        name: "Pringles Original",
+        name: "Doritos Queijo Nacho",
         category: "Salgadinhos",
-        price: 12.9,
-        image: "new-products/pringles.webp"
+        price: 8.49,
+        image: "new-products/doritos.jpeg"
     },
     {
         barcode: "132900000004",
-        name: "Chocolate Lacta Oreo",
-        category: "Doces",
-        price: 6.99,
-        image: "new-products/chocolate-lacta-oreo.webp"
+        name: "Miojo Nissin Galinha Caipira",
+        category: "Massas",
+        price: 3.49,
+        image: "new-products/miojo.jpeg"
     },
     {
         barcode: "132900000005",
